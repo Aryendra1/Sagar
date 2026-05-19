@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>img salider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="flex justify-center h-screen items-center bg-yellow-100">
+
+    <div class="slider-container w-[500px] h-[300px] overflow-hidden shadow-lg relative">
+        <div class="image-container flex">
+            <img class="rounded-lg" src="https://picsum.photos/id/237/500/300" alt="image">
+            <img class="rounded-lg" src="https://picsum.photos/id/238/500/300" alt="image">
+            <img class="rounded-lg" src="https://picsum.photos/id/239/500/300" alt="image">
+        </div>
+        <i
+            class="btn prev fa-solid fa-angle-left absolute text-red-700 top-1/2 text-2xl -translate-x-1/2 -translate-y-1/2 left-[20px] cursor-pointer z-10"></i>
+        <i
+            class="btn next fa-solid fa-angle-right absolute text-red-700 top-1/2 text-2xl -translate-x-1/2 -translate-y-1/2 right-[10px] cursor-pointer z-10"></i>
+    </div>
+
+
+    <script>
+        const nextE1 = document.querySelector(".next");
+        const prevE1 = document.querySelector(".prev");
+        const imageContainerE1 = document.querySelector(".image-container");
+        const totalImages = 3;
+        let currentImg = 1;
+
+        // Next button click
+        nextE1.addEventListener("click", () => {
+            currentImg++;
+            if (currentImg > totalImages) {
+                currentImg = 1;
+            }
+            updateImg();
+            resetAutoSlide();
+        });
+
+        // Previous button click
+        prevE1.addEventListener("click", () => {
+            currentImg--;
+            if (currentImg < 1) {
+                currentImg = totalImages;
+            }
+            updateImg();
+            resetAutoSlide();
+        });
+
+        // Update image position
+        function updateImg() {
+            const offset = (currentImg - 1) * 500;
+            imageContainerE1.style.transform = `translateX(-${offset}px)`;
+            imageContainerE1.style.transition = "transform 0.5s ease-in-out";
+        }
+
+        // Auto-slide every 3 seconds
+        let autoSlideInterval;
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(() => {
+                currentImg++;
+                if (currentImg > totalImages) {
+                    currentImg = 1;
+                }
+                updateImg();
+            }, 3000);
+        }
+
+        // Reset auto-slide timer when user clicks
+        function resetAutoSlide() {
+            clearInterval(autoSlideInterval);
+            startAutoSlide();
+        }
+
+        // Start auto-slide on page load
+        startAutoSlide();
+    </script>
+
+</body>
+
+</html>
