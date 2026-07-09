@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सूर्यपुरा ग्राम विकास पोर्टल</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Poppins & Rajdhani for Hindi/English Premium Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', 'Rajdhani', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- ========================================== -->
+    <!-- 1. HERO BANNER & HOMEPAGE MOCKUP           -->
+    <!-- ========================================== -->
+    <header class="relative bg-gradient-to-br from-amber-600 via-orange-500 to-emerald-700 text-white overflow-hidden shadow-xl">
+        <!-- Top Subtle Grid Overlay -->
+        <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#fff_1px,transparent_1px),linear-gradient(to_bottom,#fff_1px,transparent_1px)] bg-[size:20px_20px]"></div>
+        
+        <!-- Navigation -->
+        <nav class="relative z-10 max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div class="bg-white text-orange-600 p-2 rounded-full shadow-md">
+                    <i class="fa-solid from-amber-500 fa-sun text-2xl animate-spin-slow"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-wide">सूर्यपुरा <span class="text-emerald-300">डिजिटल</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 space-x-reverse font-medium text-sm lg:text-base">
+                <a href="#" class="hover:text-amber-200 transition">पंचायत सेवाएँ</a>
+                <a href="#" class="hover:text-amber-200 transition">किसान कॉर्नर</a>
+                <a href="#" class="hover:text-amber-200 transition">शिक्षा दीप</a>
+                <a href="#" class="hover:text-amber-200 transition">विकास ट्रैकर</a>
+            </div>
+            <button class="bg-white text-emerald-800 font-semibold px-5 py-2 rounded-full shadow hover:bg-emerald-50 transition transform hover:scale-105">
+                मेरी डिजिटल पहचान <i class="fa-solid fa-id-card mr-2"></i>
+            </button>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-6 pt-12 pb-24 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-right md:text-left">
+                <span class="bg-emerald-600/40 text-emerald-200 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full inline-block">
+                    एक नई सुबह, एक नया संकल्प
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    परंपरा की जड़ों से, <br>
+                    <span class="text-amber-300">प्रगति के आसमान तक।</span>
+                </h1>
+                <p class="text-lg text-orange-50 opacity-90 max-w-xl">
+                    सूर्यपुरा की मिट्टी अब डिजिटल शक्ति से महक रही है। हमारे किसान, हमारी सड़कों का जाल, और हमारी उन्नत शिक्षा व्यवस्था—सब कुछ एक क्लिक पर।
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4 justify-start">
+                    <button class="bg-amber-400 hover:bg-amber-300 text-slate-900 font-bold px-8 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                        विकास कार्यों को देखें <i class="fa-solid fa-chart-line mr-2"></i>
+                    </button>
+                    <button class="border-2 border-white/40 hover:border-white text-white font-medium px-6 py-3.5 rounded-xl transition backdrop-blur-sm">
+                        प्रधान से बात करें
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hero Character Card (Visionary Leader) -->
+            <div class="flex justify-center">
+                <div class="bg-white/10 backdrop-blur-md p-6 rounded-3xl border border-white/20 shadow-2xl max-w-sm text-center relative group overflow-hidden">
+                    <div class="absolute -top-10 -left-10 w-32 h-32 bg-amber-400/20 rounded-full blur-2xl"></div>
+                    <!-- Mock Image Avatar using FontAwesome for perfect fidelity without external image issues -->
+                    <div class="w-32 h-32 bg-gradient-to-tr from-amber-400 to-orange-500 rounded-full mx-auto mb-4 flex items-center justify-center shadow-inner relative border-4 border-white">
+                        <i class="fa-solid fa-user-tie text-white text-5xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">रामेश्वर प्रसाद 'सत्यम'</h3>
+                    <p class="text-amber-300 text-xs font-medium uppercase tracking-wider mb-3">विकास दूत / प्रधान, सूर्यपुरा</p>
+                    <p class="text-sm text-slate-200 italic">
+                        "विकास सिर्फ ईंट और सीमेंट का नाम नहीं है, यह हमारे बच्चों की आँखों में चमक और किसानों के चेहरे पर मुस्कान का नाम है।"
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-white/10 flex justify-around text-xs text-white/80">
+                        <div><strong>100%</strong> डिजिटल साक्षरता लक्ष्य</div>
+                        <div class="border-l border-white/10 px-2"><strong>5 किमी</strong> नई पक्की सड़के</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- QUICK METRICS GRID (Homepage Continuation)  -->
+    <!-- ========================================== -->
+    <section class="max-w-7xl mx-auto px-6 -mt-12 relative z-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white p-6 rounded-2xl shadow-xl flex items-center space-x-4 space-x-reverse border-b-4 border-amber-500">
+                <div class="bg-amber-100 p-3 rounded-xl text-amber-600"><i class="fa-solid fa-tractor text-2xl"></i></div>
+                <div><h4 class="text-xl font-bold">१,२००+</h4><p class="text-xs text-slate-500">सशक्त किसान</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-xl flex items-center space-x-4 space-x-reverse border-b-4 border-emerald-500">
+                <div class="bg-emerald-100 p-3 rounded-xl text-emerald-600"><i class="fa-solid fa-graduation-cap text-2xl"></i></div>
+                <div><h4 class="text-xl font-bold">१००%</h4><p class="text-xs text-slate-500">स्मार्ट स्कूल उपस्थिति</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-xl flex items-center space-x-4 space-x-reverse border-b-4 border-blue-500">
+                <div class="bg-blue-100 p-3 rounded-xl text-blue-600"><i class="fa-solid fa-road text-2xl"></i></div>
+                <div><h4 class="text-xl font-bold">२४ घंटे</h4><p class="text-xs text-slate-500">कनेक्टेड सड़के</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-xl flex items-center space-x-4 space-x-reverse border-b-4 border-purple-500">
+                <div class="bg-purple-100 p-3 rounded-xl text-purple-600"><i class="fa-solid fa-id-card-clip text-2xl"></i></div>
+                <div><h4 class="text-xl font-bold">४,५००+</h4><p class="text-xs text-slate-500">डिजिटल पहचान पत्र</p></div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-3 gap-12">
+        
+        <!-- ========================================== -->
+        <!-- 2. SOCIAL MEDIA POSTS (2 Variations)      -->
+        <!-- ========================================== -->
+        <div class="lg:col-span-2 space-y-12">
+            <h2 class="text-2xl font-bold text-slate-800 border-r-4 border-orange-500 pr-3">सोशल मीडिया अभियान (Social Posts)</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Post 1: Education/Infrastructure Focus -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-100">
+                    <div class="p-4 flex items-center space-x-3 space-x-reverse border-b border-slate-100">
+                        <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center text-white"><i class="fa-solid fa-sun"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">सूर्यपुरा ग्राम पंचायत</h4>
+                            <p class="text-[10px] text-slate-400">Sponsored • <i class="fa-solid fa-globe"></i></p>
+                        </div>
+                    </div>
+                    <!-- Post Graphic -->
+                    <div class="bg-gradient-to-br from-emerald-600 to-teal-800 p-6 text-white min-h-[220px] flex flex-col justify-between relative">
+                        <span class="absolute top-4 right-4 bg-white/20 backdrop-blur-sm text-xs px-2 py-1 rounded">#DigitalSuryapura</span>
+                        <div class="space-y-2 mt-4">
+                            <h3 class="text-2xl font-bold text-amber-300">खेत से कंप्यूटर लैब तक!</h3>
+                            <p class="text-sm opacity-90">अब सूर्यपुरा का हर बच्चा सीख रहा है कोडिंग और आधुनिक कृषि के गुर। डिजिटल पाठशाला से संवर रहा है भविष्य।</p>
+                        </div>
+                        <div class="flex justify-between items-center border-t border-white/20 pt-4 text-xs">
+                            <span><i class="fa-solid fa-school ml-1 text-amber-300"></i> १००% स्मार्ट क्लासेज</span>
+                            <span class="font-bold text-amber-300">पढ़ेंगे, बढ़ेंगे!</span>
+                        </div>
+                    </div>
+                    <!-- Post Engagement -->
+                    <div class="p-3 bg-slate-50 text-xs text-slate-500 flex justify-between border-b border-slate-100">
+                        <span><i class="fa-solid fa-heart text-red-500"></i> रामेश्वर जी और 342 अन्य</span>
+                        <span>45 शेयर्स</span>
+                    </div>
+                    <div class="p-2 flex justify-around text-slate-600 text-sm font-medium">
+                        <button class="hover:text-orange-500"><i class="fa-regular fa-thumbs-up ml-1"></i> लाइक</button>
+                        <button class="hover:text-orange-500"><i class="fa-regular fa-comment ml-1"></i> कमेंट</button>
+                        <button class="hover:text-orange-500"><i class="fa-solid fa-share ml-1"></i> शेयर</button>
+                    </div>
+                </div>
+
+                <!-- Post 2: Road & Farmer/Development Focus -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-slate-100">
+                    <div class="p-4 flex items-center space-x-3 space-x-reverse border-b border-slate-100">
+                        <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center text-white"><i class="fa-solid fa-sun"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">सूर्यपुरा ग्राम पंचायत</h4>
+                            <p class="text-[10px] text-slate-400">2 hrs ago • <i class="fa-solid fa-globe"></i></p>
+                        </div>
+                    </div>
+                    <!-- Post Graphic -->
+                    <div class="bg-gradient-to-br from-orange-500 to-amber-600 p-6 text-white min-h-[220px] flex flex-col justify-between relative">
+                        <span class="absolute top-4 right-4 bg-white/20 backdrop-blur-sm text-xs px-2 py-1 rounded">#PragatiPath</span>
+                        <div class="space-y-2 mt-4">
+                            <h3 class="text-2xl font-bold text-white">गड्ढों से मुक्ति, खुशहाली की नई सड़क!</h3>
+                            <p class="text-sm opacity-90">मुख्य हाईवे से जुड़ गई है सूर्यपुरा की रीढ़। अब किसानों की फसल बिना देरी सीधे मंडी पहुंचेगी।</p>
+                        </div>
+                        <div class="flex justify-between items-center border-t border-white/20 pt-4 text-xs">
+                            <span><i class="fa-solid fa-road ml-1 text-emerald-300"></i> पक्की सड़क, पक्का वादा</span>
+                            <span class="font-bold text-emerald-300">समय की बचत</span>
+                        </div>
+                    </div>
+                    <!-- Post Engagement -->
+                    <div class="p-3 bg-slate-50 text-xs text-slate-500 flex justify-between border-b border-slate-100">
+                        <span><i class="fa-solid fa-heart text-red-500"></i> 512 लोग</span>
+                        <span>89 शेयर्स</span>
+                    </div>
+                    <div class="p-2 flex justify-around text-slate-600 text-sm font-medium">
+                        <button class="hover:text-orange-500"><i class="fa-regular fa-thumbs-up ml-1"></i> लाइक</button>
+                        <button class="hover:text-orange-500"><i class="fa-regular fa-comment ml-1"></i> कमेंट</button>
+                        <button class="hover:text-orange-500"><i class="fa-solid fa-share ml-1"></i> शेयर</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 3. LIVE MOBILE VIEW SCREENSHOT SIMULATION  -->
+        <!-- ========================================== -->
+        <div class="space-y-6">
+            <h2 class="text-2xl font-bold text-slate-800 border-r-4 border-orange-500 pr-3">स्मार्टफोन मॉकअप (Mobile UI)</h2>
+            
+            <!-- Smartphone Shell -->
+            <div class="relative mx-auto w-[300px] h-[600px] bg-slate-900 rounded-[40px] p-3 shadow-2xl border-4 border-slate-700">
+                <!-- Speaker / Camera notch -->
+                <div class="absolute top-0 left-1/2 transform -translate-x-1/2 h-5 w-32 bg-slate-900 rounded-b-xl z-30"></div>
+                
+                <!-- Internal Screen Container -->
+                <div class="w-full h-full bg-white rounded-[32px] overflow-y-auto overflow-x-hidden relative flex flex-col justify-between">
+                    
+                    <!-- Mobile App Header -->
+                    <div class="bg-gradient-to-r from-orange-500 to-amber-500 text-white p-4 pt-6 text-right">
+                        <div class="flex justify-between items-center">
+                            <i class="fa-solid fa-bars text-lg"></i>
+                            <span class="font-bold text-sm">सूर्यपुरा डिजिटल</span>
+                            <i class="fa-solid fa-bell text-sm"></i>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Content Space -->
+                    <div class="p-3 space-y-4 flex-1">
+                        <!-- Welcome User Card -->
+                        <div class="bg-emerald-50 border border-emerald-100 p-3 rounded-xl flex items-center justify-between">
+                            <div class="text-right">
+                                <h5 class="text-xs font-bold text-emerald-800">नमस्ते, राम लाल जी</h5>
+                                <p class="text-[10px] text-emerald-600">पहचान संख्या: #SYP-2026</p>
+                            </div>
+                            <div class="w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center text-xs font-bold">RL</div>
+                        </div>
+
+                        <!-- Quick Services Grid -->
+                        <div>
+                            <p class="text-[11px] font-bold text-slate-400 mb-2 uppercase tracking-wider">त्वरित डिजिटल सेवाएँ</p>
+                            <div class="grid grid-cols-2 gap-2">
+                                <div class="bg-slate-50 p-3 rounded-xl text-center hover:bg-orange-50 transition cursor-pointer border border-slate-100">
+                                    <i class="fa-solid fa-passport text-orange-500 text-lg mb-1"></i>
+                                    <p class="text-[11px] font-semibold">e-पहचान</p>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded-xl text-center hover:bg-emerald-50 transition cursor-pointer border border-slate-100">
+                                    <i class="fa-solid fa-wheat-awn text-emerald-600 text-lg mb-1"></i>
+                                    <p class="text-[11px] font-semibold">कृषि अनुदान</p>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded-xl text-center hover:bg-blue-50 transition cursor-pointer border border-slate-100">
+                                    <i class="fa-solid fa-file-invoice text-blue-500 text-lg mb-1"></i>
+                                    <p class="text-[11px] font-semibold">शिकायत दर्ज</p>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded-xl text-center hover:bg-purple-50 transition cursor-pointer border border-slate-100">
+                                    <i class="fa-solid fa-graduation-cap text-purple-600 text-lg mb-1"></i>
+                                    <p class="text-[11px] font-semibold">ई-स्कॉलरशिप</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Village Live Updates Banner -->
+                        <div class="bg-gradient-to-br from-slate-800 to-slate-900 text-white p-3 rounded-xl relative overflow-hidden">
+                            <p class="text-[10px] text-amber-400 font-bold"><i class="fa-solid fa-circle text-red-500 animate-pulse ml-1"></i> लाइव ट्रैकर</p>
+                            <h4 class="text-xs font-bold mt-1">वार्ड नं. ४ में पक्की सड़क का कार्य चालू।</h4>
+                            <div class="w-full bg-slate-700 h-1.5 rounded-full mt-2">
+                                <div class="bg-emerald-400 h-1.5 rounded-full w-[75%]"></div>
+                            </div>
+                            <p class="text-[9px] text-slate-400 mt-1 text-left">75% पूर्ण</p>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Sticky Bottom Navigation -->
+                    <div class="bg-slate-50 border-t border-slate-100 p-2 flex justify-around text-slate-400 text-[10px]">
+                        <div class="text-orange-500 flex flex-col items-center"><i class="fa-solid fa-house text-sm mb-0.5"></i>होम</div>
+                        <div class="flex flex-col items-center hover:text-slate-700"><i class="fa-solid fa-bullhorn text-sm mb-0.5"></i>घोषणाएं</div>
+                        <div class="flex flex-col items-center hover:text-slate-700"><i class="fa-solid fa-envelope-open-text text-sm mb-0.5"></i>सुझाव</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- 4. SHORT EXPLANATION                       -->
+    <!-- ========================================== -->
+    <section class="bg-slate-900 text-slate-300 py-12 border-t-4 border-orange-500">
+        <div class="max-w-4xl mx-auto px-6 space-y-6">
+            <h2 class="text-2xl font-bold text-white border-r-4 border-amber-400 pr-3">शॉर्ट एक्सप्लेनेशन: डिजाइन स्ट्रेटेजी (Design Strategy)</h2>
+            
+            <div class="space-y-4 leading-relaxed text-sm md:text-base">
+                <p>
+                    <strong class="text-white">१. कलर पैलेट (Emotional & Premium Colors):</strong> हमने पारंपरिक भारतीय ग्रामीण रंगों को एक मॉडर्न ट्विस्ट दिया है। <span class="text-amber-400 font-bold">केसरिया/नारंगी (Amber/Orange)</span> ऊर्जा, सूर्योदय और नई सुबह का प्रतीक है, जबकि <span class="text-emerald-400 font-bold">गहरा हरा (Emerald Green)</span> समृद्धि, खेती और खुशहाली को दर्शाता है। 
+                </p>
+                <p>
+                    <strong class="text-white">२. हीरो कैरेक्टर का महत्त्व (The Visionary Leader):</strong> ग्रामीण क्षेत्रों में 'भरोसा' और 'चेहरा' बहुत मायने रखता है। इसलिए हमने रामेश्वर प्रसाद जी को एक 'डेवलपमेंट एंबेसडर' के रूप में पेश किया है, जिससे पोर्टल को एक व्यक्तिगत और भावनात्मक (emotional) टच मिलता है।
+                </p>
+                <p>
+                    <strong class="text-white">३. मोबाइल-फर्स्ट अप्रोच (Mobile-Friendly Simulation):</strong> भारत के गांवों में इंटरनेट का मुख्य जरिया स्मार्टफोन है। इसी को ध्यान में रखते हुए हमने एक लाइव मोबाइल व्यू सिमुलेटर बनाया है, जिसमें बड़े तथा साफ बटन (Touch targets) हैं ताकि कम पढ़े-लिखे लोग भी आसानी से 'डिजिटल पहचान' और 'कृषि अनुदान' जैसी सेवाओं का लाभ उठा सकें।
+                </p>
+                <p>
+                    <strong class="text-white">४. सोशल मीडिया की ताकत:</strong> गांव के गौरव (School coding & Roads) को सोशल पोस्ट्स के जरिए शेयर करने की मानसिकता को ध्यान में रखकर दोनों कार्ड्स बनाए गए हैं, जो व्हाट्सएप या फेसबुक पर आसानी से वायरल हो सकें।
+                </p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
